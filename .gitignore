@@ -12,6 +12,9 @@ venv/
 logs/*
 data/runtime/
 data/cache/
+data/*.db
+data/*.db-wal
+data/*.db-shm
 
 # OS
 .DS_Store
